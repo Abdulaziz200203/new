@@ -1,0 +1,79 @@
+{
+  "id": "com.mdblist.abdulaziz.sulaiman200203new",
+  "logo": "https://mdblist.com/static/mdblist.png",
+  "version": "1.0.1",
+  "description": "MDBList custom lists addon with MDBList account integration.",
+  "name": "New",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie"
+  ],
+  "idPrefixes": [
+    "tt"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "new-movie",
+      "genres": [
+        "action",
+        "adventure",
+        "animation",
+        "comedy",
+        "crime",
+        "documentary",
+        "drama",
+        "family",
+        "fantasy",
+        "history",
+        "horror",
+        "music",
+        "mystery",
+        "romance",
+        "science-fiction",
+        "thriller",
+        "war",
+        "western"
+      ],
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "action",
+            "adventure",
+            "animation",
+            "comedy",
+            "crime",
+            "documentary",
+            "drama",
+            "family",
+            "fantasy",
+            "history",
+            "horror",
+            "music",
+            "mystery",
+            "romance",
+            "science-fiction",
+            "thriller",
+            "war",
+            "western"
+          ]
+        },
+        {
+          "name": "skip"
+        }
+      ],
+      "extraSupported": [
+        "genre",
+        "skip"
+      ],
+      "name": "New"
+    }
+  ],
+  "stremioAddonsConfig": {
+    "issuer": "https://stremio-addons.net",
+    "signature": "eyJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2In0..y1hDkHJ2bF84nR_5hXW2TA.iU2_49LJ1CeLjK_g9rosE1wq0kKtGpU9MnDrYFfRRBLJW1k5iFxbgqodSDelmT7hGq2vH_3dFEkv52xXTs_1LHWM8F-p7MYqaO-7oYXmxDcsY0wKojOyWCPv5E03x4QW.a6fYp7J1uCDoADLp5trq4w"
+  }
+}
